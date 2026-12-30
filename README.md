@@ -22,12 +22,13 @@ UniTrade is a web-based campus marketplace designed to help college students buy
 - **Dynamic Updates:** Product listings are updated through backend API operations.
 
 ## Technologies Used
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,nodejs,express,mongodb)](https://skillicons.dev)
+
 
 ### Frontend
-- HTML5
+- HTML5 
 - CSS3
 - JavaScript
-- DM Sans Font
 
 ### Backend
 - Node.js
@@ -37,7 +38,10 @@ UniTrade is a web-based campus marketplace designed to help college students buy
 - MongoDB
 - Mongoose
 
-### Development Tools
+## Development Tools
+[![My Skills](https://skillicons.dev/icons?i=vscode,mongodb,git,github,npm)](https://skillicons.dev)
+
+
 - Visual Studio Code
 - MongoDB Compass
 - Git and GitHub
